@@ -1,0 +1,389 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+/*NAVEGACION */
+
+.seccion-oscura {
+  background-color: rgb(0, 0, 0);
+padding-top: 130px;    /* Espacio suficiente debajo del menú para el título */
+  padding-bottom: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.seccion-nav {
+  width: 100%;
+  top: 0;
+  z-index: 1050;
+  background-color: #111111; /* Color negro sólido y elegante para que no transparente */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 70px; /* Reducimos el alto de 100px a 70px */
+  padding: 0.5rem 2rem; /* Reducimos el acolchado vertical para quitar el espacio extra */
+}
+
+.seccion-nav .seccion-lista a:hover {
+  color: rgb(29, 205, 159);
+  transition-duration: 2s;
+}
+
+.opciones {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0%;
+  justify-content: center;
+  width: 100%;
+}
+
+.seccion-nav .menu-icono i {
+  align-items: center;
+  height: 100%;
+  font-size: 2.5rem;
+}
+
+.opciones .seccion-lista a {
+  text-decoration: none;
+  color: white;
+}
+
+.seccion-nav .menu-icono {
+  background-color: transparent;
+  border: none;
+}
+
+/* Seccion ORIGEN */
+
+.seccion-info {
+  background-color: rgb(34, 34, 34);
+
+  margin: 0;
+  padding: 2rem 0;
+}
+
+.seccion-titulo {
+  padding: 1rem;
+  color: aqua;
+}
+
+.imagen-origen {
+  border-radius: 15px;
+}
+
+/* Seccion EVOLUCIONO DEL DEPORTE */
+
+.seccion-evoluciono {
+  background-color: #000;
+  padding: 3rem 0;
+  display: flex;
+  flex-direction: column; /* El título arriba, las cards abajo */
+  justify-content: center; /* Centra el contenido en el eje principal */
+  min-height: 80vh;
+}
+.seccion-evoluciono .row {
+  gap: 15rem;
+  display: flex;
+  padding: 5rem 0;
+}
+
+.seccion-evoluciono .card-body {
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.seccion-evoluciono .card-body .card-title {
+  margin: 1rem;
+  font-size: 1.5rem;
+}
+
+.seccion-evoluciono .titulo-evolucion {
+  color: white;
+}
+
+.seccion-evoluciono h5 {
+  color: white;
+}
+
+.seccion-evoluciono h5:hover {
+  color: aqua;
+  transition-duration: 2s;
+}
+
+.seccion-evoluciono .card-body p {
+  font-size: 1.2rem;
+  font-family: sans-serif;
+  color: white;
+}
+
+/* SECCION DE LIGAS y TORNEOS */
+
+.seccion-ligas {
+  padding: 10rem;
+  min-height: 80vh;
+  display: flex;
+}
+
+.seccion-ligas {
+  background-color: #000;
+  padding: 20px;
+}
+
+.seccion-ligas .card {
+  margin-top: 50px;
+  box-shadow: 0 0 15px darkgray;
+  border: none;
+  transition: transform 3s ease;
+}
+
+.seccion-ligas .card:hover {
+  box-shadow: 0 8px 10px rgba(0, 0, 0, 0.25);
+}
+
+.seccion-ligas h1 {
+  text-align: center;
+  color: white;
+}
+
+.seccion-ligas .card-italiana {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centra el contenido horizontalmente */
+  justify-content: space-around;
+}
+
+.seccion-ligas .card-italiana img {
+  width: 82%;
+}
+
+/* PIE DE PAGINA (FOOTER) */
+
+.seccion-footer {
+  min-height: 80vh;
+  padding: 100px;
+  background-color: rgb(34, 34, 34);
+}
+
+.seccion-footer .form-footer {
+  max-width: 500px;
+}
+.seccion-footer .titulo-footer {
+  text-align: center;
+  color: aquamarine;
+}
+
+.seccion-footer .form-footer {
+  padding: 3rem;
+}
+
+.seccion-footer .form-footer:hover {
+  border-radius: 8px;
+  box-shadow: 0 8px 40px black;
+  transition: all 1s ease-in-out;
+}
+
+.seccion-footer .titulo-redes {
+  text-align: center;
+  color: aquamarine;
+  padding: 20px;
+}
+
+.seccion-footer .iconos-redes-sociales {
+  display: flex;
+  justify-content: center;
+  font-size: 2.2rem;
+  gap: 25px;
+}
+
+.seccion-footer .iconos-redes-sociales a .bi-facebook:hover {
+  transition-duration: 1s;
+  box-shadow: 0 0 10px blue;
+}
+
+.seccion-footer .iconos-redes-sociales a .bi-twitter-x {
+  color: #000;
+}
+
+.seccion-footer .iconos-redes-sociales a .bi-twitter-x:hover {
+  box-shadow: 0 0 10px #000;
+  border-radius: 8px;
+  transition-duration: 1s;
+}
+
+.seccion-footer .iconos-redes-sociales a .bi-whatsapp {
+  color: green;
+}
+
+.seccion-footer .iconos-redes-sociales a .bi-youtube {
+  color: red;
+}
+
+.seccion-footer .iconos-redes-sociales .bi-youtube:hover {
+  box-shadow: 0 0 10px red;
+  transition-duration: 1s;
+}
+
+.seccion-footer .iconos-redes-sociales a .bi-whatsapp:hover {
+  box-shadow: 0 0 10px green;
+  border-radius: 8px;
+  transition-duration: 1s;
+}
+
+/* BOTON DE FOOTER*/
+.form-footer button {
+  display: flex;
+  margin: auto;
+  background-color: rgb(34, 34, 34);
+  border-color: aqua;
+}
+
+.form-footer button:hover {
+  background-color: aquamarine;
+  color: black;
+  border: 4px solid black;
+}
+
+/* RESPONSIVO */
+
+/* NAVEGACION */
+@media screen and (max-width: 1366px) {
+  .container-fluid {
+    min-height: 0;
+    height: auto;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Estilos solo cuando el menú está colapsado (en modo hamburguesa) */
+  .navbar-collapse.show .opciones,
+  .navbar-collapse.collapsing .opciones {
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 0;
+    gap: 15px;
+  }
+
+  /* Aseguramos que los enlaces mantengan buena visibilidad */
+  .seccion-lista a {
+    text-decoration: none;
+    color: white; /* Cambiado a blanco para que resalte sobre el fondo oscuro */
+    font-size: 1.2rem;
+  }
+
+  .seccion-nav {
+    margin: 0;
+    width: 100%;
+    border-radius: 0; /* Evitamos bordes extraños en pantallas completas */
+    height: auto;
+    padding: 1rem 2rem;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .seccion-nav {
+    padding: 1rem;
+  }
+
+  /* Alineación del botón de hamburguesa al extremo derecho si es necesario */
+
+}
+
+/* RESPONSIVO PARA LA SECCION  EVOLUCION DEL DEPORTE */
+
+@media screen and (max-width: 375px) {
+  .seccion-evoluciono {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 1rem;
+  }
+
+  .seccion-evoluciono {
+    padding-bottom: 20px;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .seccion-evoluciono {
+    padding: 10em 0;
+  }
+
+  .seccion-evoluciono .card-body {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* SECICION RESPONSIVO DE CARDS DE TORNEOS Y LIGAS  */
+
+@media screen and (max-width: 970px) {
+  .seccion-ligas .card {
+    margin-bottom: 20px;
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .seccion-ligas .card {
+    margin-bottom: 20px;
+    width: 100% !important;
+  }
+}
+
+/* SECICION  FOOTER  */
+
+@media screen and (max-width: 970px) {
+  .seccion-footer {
+    display: flex;
+    flex-direction: column;
+   padding: 2rem 1.5rem;
+  }
+
+  .seccion-footer .form-footer {
+    margin: auto;
+  }
+
+  .seccion-footer .redes-sociales {
+    margin-top: 4rem;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .seccion-footer {
+    padding: 2rem 10px;
+  }
+
+  .seccion-footer .form-footer {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+  }
+
+  .form-footer input {
+    display: flex;
+    width: 80%;
+    align-items: center;
+    margin: auto;
+  }
+
+  .form-footer textarea {
+    margin: auto;
+    padding: 40px;
+    width: 80%;
+  }
+
+  .form-footer button {
+    display: flex;
+    margin: auto;
+    width: 40%;
+  }
+}
